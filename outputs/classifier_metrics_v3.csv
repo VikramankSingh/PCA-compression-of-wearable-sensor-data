@@ -1,0 +1,5 @@
+model,features,accuracy,f1
+LogReg,raw (288),0.522,0.505
+LogReg,PCA 95%,0.521,0.507
+RandForest,raw (288),0.538,0.489
+RandForest,PCA 95%,0.528,0.491

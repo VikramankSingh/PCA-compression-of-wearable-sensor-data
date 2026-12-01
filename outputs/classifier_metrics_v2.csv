@@ -1,0 +1,9 @@
+set,model,features,accuracy,f1
+all features,LogReg,raw,0.642,0.618
+all features,LogReg,PCA 95%,0.64,0.647
+all features,RandForest,raw,0.667,0.681
+all features,RandForest,PCA 95%,0.656,0.663
+without label-source cols,LogReg,raw,0.641,0.617
+without label-source cols,LogReg,PCA 95%,0.64,0.645
+without label-source cols,RandForest,raw,0.666,0.682
+without label-source cols,RandForest,PCA 95%,0.648,0.657
